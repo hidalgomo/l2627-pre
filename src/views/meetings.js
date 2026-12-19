@@ -32,7 +32,7 @@ export function Meetings() {
         { type: 'general', date: new Date(Date.UTC(year, 10, 16, hour, 0)), note: 'Hybrid Meeting' },
 
         { type: 'steward', date: new Date(Date.UTC(year, 1, 16, hour, 0)) },
-        { type: 'steward', date: new Date(Date.UTC(year, 4, 20, hour, 0)) },
+        { type: 'steward', date: new Date(Date.UTC(year, 3, 20, hour, 0)) },
         { type: 'steward', date: new Date(Date.UTC(year, 9, 19, hour, 0)) },
 
         { type: 'event', date: new Date(Date.UTC(2026, 11, 18)), note: 'Holiday Party' },
