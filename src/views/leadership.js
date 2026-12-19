@@ -49,12 +49,12 @@ const people = [
     },
     {
         name: "Sumiko Gilchrist",
-        role: "Executive Board Member, DC 37 Delegate",
+        role: "DC 37 Delegate",
         imageUrl2: sumikoGilchrist
     },
     {
         name: "Marie R. Jeremie",
-        role: "Executive Board Member, DC 37 Delegate",
+        role: "Executive Board Member",
         imageUrl2: marieJeremie
     },
     {
