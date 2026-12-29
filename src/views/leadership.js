@@ -8,6 +8,7 @@ import renettaEnglish from '../assets/RenettaEnglish200x200.jpg'
 import marieJeremie from '../assets/MarieJeremie300x300.jpg'
 import annaPanickerDiaz from '../assets/AnnaPanickerDiaz300x300.jpg'
 import maryVanNoy from '../assets/MaryVanNoy300x300.jpg'
+import jordanPecora from '../assets/JordanPecora300x300.jpg'
 
 const people = [
     {
@@ -46,6 +47,11 @@ const people = [
         name: "George Villegas",
         role: "Executive Board Member, DC 37 Delegate",
         imageUrl2: "https://local2627.org/resources/images/GeorgeVillegas150x225_20151020.jpg"
+    },
+    {
+        name: "Jordan Pecora",
+        role: "Executive Board Member",
+        imageUrl2: jordanPecora
     },
     {
         name: "Sumiko Gilchrist",
